@@ -6,6 +6,7 @@ That's called a bend. that's the proper way to do it. That's not me, it's just a
 ![dont-bend-like-this-768x1024](https://github.com/user-attachments/assets/dde4379d-fd04-49e6-97b3-1a47cf4c1d71)
 
 
+That's the improper way to bend.
 
 ![MTP-Technique-1-1-1 1-225x300](https://github.com/user-attachments/assets/a601eb71-bc7e-4ec1-a7bb-68a090086132)
 
