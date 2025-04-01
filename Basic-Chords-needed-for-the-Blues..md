@@ -27,3 +27,13 @@ Here are the attached files.
 
 
 ![download (6)](https://github.com/user-attachments/assets/96900796-9ce5-4a3f-972e-c86bcf7d53c1)
+
+
+
+![guitartabcreator_fretboard](https://github.com/user-attachments/assets/e1ad646d-36b7-4ad1-add2-3ead1eb5f7bd)
+
+
+
+
+
+![guitartabcreator_fretboard (1)](https://github.com/user-attachments/assets/82b66bc3-6779-49b6-9c20-67e8f09a5c69)
